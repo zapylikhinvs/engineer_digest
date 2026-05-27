@@ -1,0 +1,22 @@
+# Список источников для парсинга.
+# Одна запись на строку. # — комментарий.
+# Каналы — @username. Чаты/супергруппы — числовой ID.
+
+# === Каналы ===
+@ilia_agi
+@data_analysis_ml
+@data_secrets
+@denissexy
+@gonzo_ML
+@seeallochnaya
+@tech_priestess
+@vibecoding_tg
+@journal_yandex_education
+@cryptovalerii
+@stpnv_ai
+@datafeeling
+
+# === Чаты ===
+# Чат из web.telegram.org/k/#-2468413000 — для супергрупп Telethon обычно
+# ждёт формат -100<id>. Если "-2468413000" не сработает, замени на полный.
+-1002468413000

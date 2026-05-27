@@ -1,0 +1,14 @@
+.env
+*.session
+*.session-journal
+venv/
+__pycache__/
+*.pyc
+*.log
+downloads/
+channels_*.json
+channels_*.csv
+digest/digest_*.md
+digest/topics/
+digest/posts/
+.DS_Store
